@@ -2264,7 +2264,7 @@ addLayer("u", {
             currencyInternalName: "rrna",
             style: function(){
                 if (hasUpgrade(this.layer, this.id)) {
-                    return {'background': 'blue'}
+                    return {'background': 'rgb(100, 100, 247)'}
                 } else {
                     return
                 }
@@ -2280,7 +2280,7 @@ addLayer("u", {
             currencyInternalName: "rrna",
             style: function(){
                 if (hasUpgrade(this.layer, this.id)) {
-                    return {'background': 'blue'}
+                    return {'background': 'rgb(100, 100, 247)'}
                 } else {
                     return
                 }
@@ -2301,7 +2301,7 @@ addLayer("u", {
             currencyInternalName: "rrna",
             style: function(){
                 if (hasUpgrade(this.layer, this.id)) {
-                    return {'background': 'blue'}
+                    return {'background': 'rgb(100, 100, 247)'}
                 } else {
                     return
                 }
@@ -2322,7 +2322,7 @@ addLayer("u", {
             currencyInternalName: "rrna",
             style: function(){
                 if (hasUpgrade(this.layer, this.id)) {
-                    return {'background': 'blue'}
+                    return {'background': 'rgb(100, 100, 247)'}
                 } else {
                     return
                 }
@@ -2338,7 +2338,7 @@ addLayer("u", {
             currencyInternalName: "rrna",
             style: function(){
                 if (hasUpgrade(this.layer, this.id)) {
-                    return {'background': 'blue'}
+                    return {'background': 'rgb(100, 100, 247)'}
                 } else {
                     return
                 }
@@ -2360,7 +2360,7 @@ addLayer("u", {
             currencyInternalName: "rrna",
             style: function(){
                 if (hasUpgrade(this.layer, this.id)) {
-                    return {'background': 'blue'}
+                    return {'background': 'rgb(100, 100, 247)'}
                 } else {
                     return
                 }
@@ -2382,7 +2382,7 @@ addLayer("u", {
             currencyInternalName: "rrna",
             style: function(){
                 if (hasUpgrade(this.layer, this.id)) {
-                    return {'background': 'blue'}
+                    return {'background': 'rgb(100, 100, 247)'}
                 } else {
                     return
                 }
@@ -2404,7 +2404,7 @@ addLayer("u", {
             currencyInternalName: "rrna",
             style: function(){
                 if (hasUpgrade(this.layer, this.id)) {
-                    return {'background': 'blue'}
+                    return {'background': 'rgb(100, 100, 247)'}
                 } else {
                     return
                 }
@@ -2426,7 +2426,7 @@ addLayer("u", {
             currencyInternalName: "rrna",
             style: function(){
                 if (hasUpgrade(this.layer, this.id)) {
-                    return {'background': 'blue'}
+                    return {'background': 'rgb(100, 100, 247)'}
                 } else {
                     return
                 }
@@ -2448,7 +2448,7 @@ addLayer("u", {
             currencyInternalName: "rrna",
             style: function(){
                 if (hasUpgrade(this.layer, this.id)) {
-                    return {'background': 'blue'}
+                    return {'background': 'rgb(100, 100, 247)'}
                 } else {
                     return
                 }
@@ -2464,7 +2464,7 @@ addLayer("u", {
             currencyInternalName: "rrna",
             style: function(){
                 if (hasUpgrade(this.layer, this.id)) {
-                    return {'background': 'blue'}
+                    return {'background': 'rgb(100, 100, 247)'}
                 } else {
                     return
                 }
@@ -2480,7 +2480,7 @@ addLayer("u", {
             currencyInternalName: "rrna",
             style: function(){
                 if (hasUpgrade(this.layer, this.id)) {
-                    return {'background': 'blue'}
+                    return {'background': 'rgb(100, 100, 247)'}
                 } else {
                     return
                 }
@@ -2502,7 +2502,7 @@ addLayer("u", {
             currencyInternalName: "rrna",
             style: function(){
                 if (hasUpgrade(this.layer, this.id)) {
-                    return {'background': 'blue'}
+                    return {'background': 'rgb(100, 100, 247)'}
                 } else {
                     return
                 }
