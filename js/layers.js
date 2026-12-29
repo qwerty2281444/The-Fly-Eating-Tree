@@ -4421,7 +4421,7 @@ addLayer("ge", {
             currencyInternalName: "alpha",
             currencyLocation() { return player.ge },
             effect() {
-                let eff = player.ge.alpha.add(1).log(20)
+                let eff = player.ge.alpha.add(2).log(20)
                 return eff
             },
             effectDisplay() { return `${format(this.effect())}x` },
@@ -4435,7 +4435,7 @@ addLayer("ge", {
             currencyInternalName: "points",
             currencyLocation() { return player.ge },
             effect() {
-                let eff = player.ge.points.add(1).log(2)
+                let eff = player.ge.points.add(2).log(2)
                 return eff
             },
             effectDisplay() { return `${format(this.effect())}x` },
@@ -4515,7 +4515,7 @@ addLayer("ge", {
             currencyInternalName: "rank",
             currencyLocation() { return player.ge },
             effect() {
-                let eff = player.s.nutrients.add(1).log(5)
+                let eff = player.s.nutrients.add(2).log(5)
                 return eff
             },
             effectDisplay() { return `${format(this.effect())}x` },
@@ -4603,7 +4603,7 @@ addLayer("ge", {
             currencyInternalName: "points",
             currencyLocation() { return player.ge },
             effect() {
-                let eff = player.points.add(1).log(2)
+                let eff = player.points.add(2).log(2)
                 return eff
             },
             effectDisplay() { return `${format(this.effect())}x` },
