@@ -1,7 +1,6 @@
 let modInfo = {
 	name: "Devourer of Flies",
 	author: "THE ABSOLUTE OF FLIES aka Myxoedema",
-	pointsName: "Flies",
 	modFiles: ["layers.js", "tree.js"],
 	get pointsName() {
         let gain = getPointGen()

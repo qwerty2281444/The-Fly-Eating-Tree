@@ -1485,7 +1485,7 @@ addLayer("e", {
             cost: new Decimal(35),
             unlocked() {return hasUpgrade("e", 51)},
             effect() {
-                let eff = player.points.log("1e600").add(1)
+                let eff = player.points.add(1).log("1e600")
                 return eff
             },
             effectDisplay() { return format(upgradeEffect(this.layer, this.id))+"x" }, 
@@ -1836,7 +1836,7 @@ addLayer("e", {
             unlocked() {return hasUpgrade("e", 105)},
             branches: ["101"],
             effect() {
-                let eff = player.vi.virions.pow(0.07)
+                let eff = player.vi.virions.add(1).pow(0.07)
                 return eff
             },
             effectDisplay() { return format(upgradeEffect(this.layer, this.id))+"x" }, 
